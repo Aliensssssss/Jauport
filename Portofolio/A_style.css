@@ -1,0 +1,373 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    overflow: hidden;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================
+   HERO BACKGROUND
+========================================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 500px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("../Images/view2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    position: absolute;
+
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 9999;
+
+    width: max-content;
+    max-width: calc(100% - 30px);
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* AVATAR */
+
+.avatar {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
+    color: #222;
+
+    border-radius: 50%;
+
+    font-size: 26px;
+
+    cursor: pointer;
+}
+
+/* NAVIGATION MENU */
+
+.nav-menu {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 5px;
+
+    max-width: 100%;
+}
+
+
+/* NAVIGATION LINK */
+
+.nav-link {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 8px 17px;
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+/* ACTIVE LINK */
+
+.nav-link.active {
+    background: #2878f5;
+    color: white;
+
+    box-shadow:
+        0 3px 12px rgba(40, 120, 245, 0.4);
+}
+
+
+/* HOVER LINK */
+
+.nav-link:not(.active):hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+/* =========================================
+   PAGE SYSTEM
+========================================= */
+
+.page {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    width: 100%;
+    height: 100%;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 110px 25px 30px;
+
+    overflow-y: auto;
+}
+
+
+/* ACTIVE PAGE */
+
+.page.active {
+    display: flex;
+
+    animation: pageEnter 0.55s ease both;
+}
+
+
+/* PAGE TRANSITION */
+
+@keyframes pageEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   HOME CONTENT
+========================================= */
+
+.home-content {
+    width: 100%;
+    max-width: 850px;
+
+    text-align: center;
+
+    color: white;
+}
+
+
+/* WELCOME SMALL */
+
+.welcome-small {
+    margin-bottom: 15px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 5px;
+
+    animation: fadeUp 0.8s 0.1s both;
+}
+
+
+/* WELCOME TITLE */
+
+.welcome-title {
+    font-size: clamp(38px, 6vw, 75px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    text-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.3);
+
+    animation: fadeUp 0.8s 0.3s both;
+}
+
+
+/* TITLE SPAN */
+
+.welcome-title span {
+    color: #64a2ff;
+}
+
+
+/* WELCOME DESCRIPTION */
+
+.welcome-description {
+    margin-top: 20px;
+
+    color: #eee;
+
+    font-size: 16px;
+
+    animation: fadeUp 0.8s 0.5s both;
+}
+
+
+/* EXPLORE BUTTON */
+
+.explore-btn {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #2878f5;
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    animation: fadeUp 0.8s 0.7s both;
+}
+
+
+/* BUTTON HOVER */
+
+.explore-btn:hover {
+    background: #1263df;
+
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   HOME ANIMATION
+========================================= */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        top: 15px;
+
+        max-width: calc(100% - 16px);
+    }
+
+    .nav-menu {
+        gap: 2px;
+
+        padding: 4px;
+    }
+
+    .nav-link {
+        padding: 8px 10px;
+
+        font-size: 11px;
+    }
+
+    .page {
+        padding: 90px 15px 25px;
+    }
+
+    .welcome-small {
+        font-size: 11px;
+
+        letter-spacing: 3px;
+    }
+
+    .welcome-title {
+        font-size: clamp(34px, 10vw, 48px);
+    }
+
+    .welcome-description {
+        font-size: 13px;
+    }
+
+    .explore-btn {
+        padding: 11px 22px;
+
+        font-size: 13px;
+    }
+
+}

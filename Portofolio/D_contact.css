@@ -1,0 +1,554 @@
+
+/* =========================================
+   1. GLOBAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body#contact {
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+
+    overflow: hidden;
+}
+
+body#contact {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-image: url("Images/view4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    width: max-content;
+    max-width: calc(100% - 30px);
+
+    padding: 8px 18px;
+
+    background: rgba(15, 20, 35, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nav-link {
+    display: block;
+    padding: 9px 17px;
+
+    color: #d5dbea;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    border-radius: 30px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #fff;
+    background: #2878f5;
+}
+
+/* RESPONSIVE NAVBAR */
+@media (max-width: 480px) {
+    .navbar {
+        top: 12px;
+        max-width: calc(100% - 20px);
+        padding: 6px 9px;
+    }
+    .nav-menu {
+        gap: 2px;
+    }
+    .nav-link {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+}
+
+#contact .nav-menu {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+#contact .nav-link {
+    display: inline-block;
+
+    padding: 9px 17px;
+
+    color: #d5dbea;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+#contact .nav-link:hover,
+#contact .nav-link.active {
+    color: #fff;
+    background: #2878f5;
+}
+
+
+/* =========================================
+   3. CONTACT SECTION
+========================================= */
+
+#contact .contact-section {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+
+    min-height: 0;
+
+    padding: 90px 20px 20px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   4. CONTACT CARD
+========================================= */
+
+#contact .contact-card {
+    width: 100%;
+    max-width: 440px;
+
+    height: auto;
+
+    max-height: calc(100vh - 110px);
+    max-height: calc(100svh - 110px);
+
+    padding: 35px 38px 30px;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 25px;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.12);
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   5. HEADER
+========================================= */
+
+#contact .contact-header {
+    margin-bottom: 22px;
+}
+
+#contact .contact-header h1 {
+    margin-bottom: 6px;
+
+    color: #202533;
+
+    font-size: 27px;
+    font-weight: 700;
+}
+
+#contact .contact-header p {
+    color: #9298a5;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   6. SOCIAL LIST
+========================================= */
+
+#contact .social-list {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact .social-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 13px 2px;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #eeeeef;
+
+    transition: transform 0.3s ease;
+}
+
+#contact .social-item:last-child {
+    border-bottom: none;
+}
+
+#contact .social-item:hover {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   7. SOCIAL ICON
+========================================= */
+
+#contact .social-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    font-size: 22px;
+
+    transition: transform 0.3s ease;
+}
+
+#contact .linkedin {
+    background: #e8f2fc;
+    color: #0a66c2;
+}
+
+#contact .instagram {
+    background: #fce9f1;
+    color: #e1306c;
+}
+
+#contact .github {
+    background: #eeeeee;
+    color: #171717;
+}
+
+#contact .tiktok {
+    background: #eeeeee;
+    color: #111111;
+}
+
+#contact .social-item:hover .social-icon {
+    transform: scale(1.1);
+}
+
+
+/* =========================================
+   8. SOCIAL INFORMATION
+========================================= */
+
+#contact .social-info {
+    flex: 1;
+}
+
+#contact .social-info h3 {
+    margin-bottom: 4px;
+
+    color: #252a35;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#contact .social-info p {
+    color: #9298a5;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   9. EXTERNAL LINK ICON
+========================================= */
+
+#contact .external-icon {
+    color: #b5bbc5;
+
+    font-size: 11px;
+
+    transition: color 0.3s ease;
+}
+
+#contact .social-item:hover .external-icon {
+    color: #2878f5;
+}
+
+
+/* =========================================
+   10. PROFILE IMAGE
+========================================= */
+
+#contact .profile-container {
+    position: relative;
+
+    width: 100%;
+    height: 170px;
+
+    flex-shrink: 0;
+
+    margin-top: 20px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: #eeeeee;
+}
+
+#contact .profile-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 35%;
+
+    transition: transform 0.5s ease;
+}
+
+#contact .profile-container:hover .profile-image {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   11. IMAGE OVERLAY
+========================================= */
+
+#contact .profile-overlay {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 30px 15px 15px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.7)
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.3s ease;
+}
+
+#contact .profile-container:hover .profile-overlay {
+    opacity: 1;
+}
+
+#contact .profile-overlay h3 {
+    margin-bottom: 5px;
+
+    font-size: 15px;
+}
+
+#contact .profile-overlay p {
+    color: #eeeeee;
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   12. ANIMATION
+========================================= */
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   13. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    #contact .contact-section {
+        padding: 90px 18px 20px;
+    }
+
+    #contact .contact-card {
+        max-width: 420px;
+    }
+
+}
+
+
+/* =========================================
+   14. RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    #contact .navbar {
+        top: 12px;
+
+        max-width: calc(100% - 20px);
+
+        padding: 6px 9px;
+    }
+
+    #contact .nav-menu {
+        gap: 2px;
+    }
+
+    #contact .nav-link {
+        padding: 8px 10px;
+
+        font-size: 11px;
+    }
+
+    #contact .contact-section {
+        padding: 85px 15px 15px;
+    }
+
+    #contact .contact-card {
+        padding: 25px 20px 20px;
+
+        max-height: calc(100svh - 100px);
+    }
+
+    #contact .contact-header h1 {
+        font-size: 24px;
+    }
+
+    #contact .profile-container {
+        height: 150px;
+    }
+
+}
+
+
+/* =========================================
+   15. SHORT SCREEN
+========================================= */
+
+@media (max-height: 650px) and (min-width: 481px) {
+
+    #contact .contact-section {
+        padding-top: 75px;
+        padding-bottom: 10px;
+    }
+
+    #contact .contact-card {
+        max-height: calc(100svh - 85px);
+
+        padding-top: 22px;
+        padding-bottom: 20px;
+    }
+
+    #contact .contact-header {
+        margin-bottom: 12px;
+    }
+
+    #contact .social-item {
+        padding: 9px 2px;
+    }
+
+    #contact .profile-container {
+        height: 120px;
+        margin-top: 12px;
+    }
+
+}
+
+
+/* =========================================
+   16. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contact *,
+    #contact *::before,
+    #contact *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
