@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Daftar halaman website
     const pageRoutes = {
-        home: "1_index.html",
+        home: "index.html",
         about: "2_about.html",
         portfolio: "3_portofolio.html",
         contact: "4_contact.html"
